@@ -1,0 +1,95 @@
+{
+    "_display": "SEDA-182",
+    "id": 182,
+    "text": "waste ai",
+    "signal_id": "cb79563c-29a0-488c-aa4a-82e0b359bd8b",
+    "status": {
+        "text": " Updted by SEDA",
+        "user": "samirs@shyenatechyarns.com",
+        "state": "a",
+        "state_display": "Geannuleerd",
+        "state_name": "Geannuleerd",
+        "target_api": "null",
+        "extra_properties": "null"
+,
+        "created_at": "2022-03-16T16:01:52.210846+01:00"
+    },
+    "created_at": "2022-03-16T15:58:05.184607+01:00",
+    "updated_at": "2022-03-16T16:09:17.446842+01:00",
+    "incident_date_start": "2022-03-16T15:58:05.153631+01:00",
+    "incident_date_end": "null",
+    "finished_by": "null",
+    "country": "null",
+    "city": "null",
+    "city_object": [],
+    "category": {
+        "sub": "Afval",
+        "sub_slug": "afvalbak-beschadigd",
+        "category_url": "https://seda-dev.mycleancity.nl/signals/v1/public/terms/categories/Afval/Afvalbakken/Afvalbak/Beschadigd",
+        "departments": [
+            {
+                "code": "Mil",
+                "name": "Milieubeheer",
+                "routed_to": "MB"
+            }
+        ],
+        "created_by": "null"
+,
+        "text": "Afval-Afvalbakken-Afvalbak-Beschadigd",
+        "category_level_name1": "Afval",
+        "category_level_name2": "Afvalbakken",
+        "category_level_name3": "Afvalbak",
+        "category_level_name4": "Beschadigd",
+        "filter_label": "Afval-Afvalbakken-Afvalbak-Beschadigd"
+    },
+    "directing_departments": [
+        {
+            "id": 22,
+            "code": "Mil",
+            "name": "Milieubeheer",
+            "is_intern": true,
+            "app": "MB"
+        }
+    ],
+    "schedule_datetime": "null",
+    "webform_kenmark": "808TPW",
+    "mb_report_id": "null",
+    "facilitator_report_id": "null",
+    "report_days": "",
+    "forman_emp_name": "",
+    "urgency": "",
+    "plan_time": "",
+    "source": "Melding Doen",
+    "updates": [],
+    "location": {
+        "id": 184,
+        "stadsdeel": "Haagse Hout",
+        "address": {
+            "postcode": "2596AL",
+            "stadsdeel": "Haagse Hout",
+            "huisletter": "",
+            "huisnummer": "7",
+            "streetname": "Zuid-Hollandlaan",
+            "woonplaats": "Den Haag",
+            "openbare_ruimte": ""
+        },
+        "address_text": "Zuid-Hollandlaan 7  2596AL Den Haag",
+        "secondary_address": "null"
+,
+        "geometrie": {
+            "type": "Point",
+            "coordinates": [
+                4.317700183139723,
+                52.08641437241327
+            ]
+        },
+        "extra_properties": "null"
+,
+        "created_by": "null"
+,
+        "bag_validated": false
+    },
+    "mb_mapping": "null",
+    "updated_by": "SEDA",
+    "notes": []
+}

@@ -1,0 +1,1 @@
+<QueryDict: {'csrfmiddlewaretoken': ['1GVIx0VaLYVNW15ZzqNfWQcrQ6GznfapzhbHRf90Ks3mGANPyl4q0xjJLmIj41sb'], 'name': ['Sonam'], 'roll': ['1345'], 'city': ['Loharwas'], 'passby': ['Any']}>

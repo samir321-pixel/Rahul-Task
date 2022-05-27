@@ -1,0 +1,4 @@
+{'name': 'LakhanSingh', 'roll': '1345', 'city': 'Loharwas', 'passby': 'Any'}{'name': 'Raju', 'roll': '1345', 'city': 'Loharwas', 'passby': 'Any'}{'name': 'Sanju', 'roll': '1345', 'city': 'Loharwas', 'passby': 'Any'} 
+ 
+{'name': 'RamSingh', 'roll': '1345', 'city': 'Loharwas', 'passby': 'Any'} 
+ 
